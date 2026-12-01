@@ -1,6 +1,21 @@
 # LegalIQ — AI-Driven Legal Intelligence Platform
 
 **LegalIQ** is a full-stack legal intelligence and case analytics platform engineered specifically for Indian jurisprudence (Supreme Court and High Court judgments). It transforms dense, unstructured court judgment PDFs into structured, interactive **Case Intelligence Cards**—complete with paragraph-level source verification, interactive citation network graphs, predictive outcome analytics, automated argument drafting, and a context-aware legal AI assistant.
+<img width="1600" height="787" alt="image" src="https://github.com/user-attachments/assets/a4c17202-5028-4570-bffd-4485f93d95bd" />
+<img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/ddfe958d-837d-4d6c-a3ad-0ebc8221e494" />
+<img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/062b161a-08a5-4761-aa05-b17b76dc0c3a" />
+<img width="1600" height="787" alt="image" src="https://github.com/user-attachments/assets/dc39a499-9bea-4d5c-90a7-5137aecd08f7" />
+<img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/e5ad9cd9-8f3b-4b5e-8379-1ad6dea7ec8b" />
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/5e4f981e-7f2f-4503-85e0-7f5d15e928d5" />
+<img width="1600" height="795" alt="image" src="https://github.com/user-attachments/assets/903bd154-14d3-4166-92a3-3dd602e3f1fc" />
+<img width="1600" height="796" alt="image" src="https://github.com/user-attachments/assets/c5b85dd8-7ebb-41d6-b333-36a3db8971c8" />
+<img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/11b30af5-86e7-40bf-ac6d-07c28c8e3f22" />
+<img width="1600" height="792" alt="image" src="https://github.com/user-attachments/assets/12ebabc7-9a55-417a-9846-9c5aaf995d49" />
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/7fcae802-218a-4878-94f5-eb5bbdeabf7d" />
+<img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/cbf98a9c-37b9-4406-ade2-702a7ac61e48" />
+<img width="1600" height="789" alt="image" src="https://github.com/user-attachments/assets/0a0fab9b-d31e-4543-9df9-0415083bce96" />
+<img width="1600" height="787" alt="image" src="https://github.com/user-attachments/assets/3d739141-b58b-47b0-81f6-4ac373bf125e" />
+<img width="1600" height="802" alt="image" src="https://github.com/user-attachments/assets/1ded3f27-b448-4fdb-87f8-4307d7c3a699" />
 
 ## Table of Contents
 
